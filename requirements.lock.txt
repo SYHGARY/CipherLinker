@@ -1,0 +1,5 @@
+# Exact dependency versions used for the final Linux test run.
+# Optional: .venv/bin/python -m pip install -r requirements.lock.txt
+cffi==2.1.1
+cryptography==50.0.2
+pycparser==3.12

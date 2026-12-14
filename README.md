@@ -20,10 +20,9 @@
 
 ```bash
 sudo apt update
-sudo apt install -y python3 python3-venv python3-pip openssl unzip
+sudo apt install -y python3 python3-venv python3-pip openssl
 
-unzip securechat-openssl.zip
-cd securechat-openssl
+cd CipherLinker
 bash scripts/setup.sh
 ```
 

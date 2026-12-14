@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+certs/
+history/
+*.db
+*.db-journal
+*.key
+*.zip
