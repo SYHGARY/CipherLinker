@@ -99,7 +99,7 @@ class Vault:
                 raise ValueError("invalid state")
             self.count = struct.unpack("!Q", plain[:8])[0]
             self.head = plain[8:]
-            self.entries()  # Verify the complete chain before permitting writes.
+            self.entries()  
 
     def _encrypt_state(self, count, head):
         nonce = os.urandom(12)
